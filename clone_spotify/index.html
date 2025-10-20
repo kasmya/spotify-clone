@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - Your favourite music is here</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li class="brand"><img alt="Spotify" src="logo.png">Spotify</li>
+            <li>Home</li>
+            <li>About</li>
+
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="songlist">
+            <h1>Best of Ariana Grande- No Copyright</h1>
+            <div class="songitemcontainer">
+                
+<div class="songitem">
+                    <img src="cover_1.jpg" alt="1">
+                    <span class="songName">We can't be friends</span>
+                    <span class="songlistplay"><span class="timestamp">3:49 <i class="far songitemplay fa-circle-play"></i> </span> </span>
+                </div>
+
+                <div class="songitem">
+                    <img src="cover_2.png" alt="2">
+                    <span class="songName">Dangerous Woman</span>
+                    <span class="songlistplay"><span class="timestamp">3:55 <i class="far songitemplay fa-circle-play"></i> </span> </span>
+                </div>
+
+                <div class="songitem">
+                    <img src="cover_3.jpg" alt="3">
+                    <span class="songName">Bloodline</span>
+                    <span class="songlistplay"><span class="timestamp">3:38 <i class="far songitemplay fa-circle-play"></i> </span> </span>
+                </div>
+
+                <div class="songitem">
+                    <img src="cover_4.webp" alt="4">
+                    <span class="songName">Positions</span>
+                    <span class="songlistplay"><span class="timestamp">2:52 <i class="far songitemplay fa-circle-play"></i> </span> </span>
+                </div>
+
+                <div class="songitem">
+                    <img src="cover_5.jpg" alt="5">
+                    <span class="songName">One Last Time</span>
+                    <span class="songlistplay"><span class="timestamp">3:19 <i class="far songitemplay fa-circle-play"></i> </span> </span>
+                </div>
+            </div>
+        </div>
+        <div class="songbanner"></div>
+    </div>
+
+    <div class="bottom">
+        <input type="range" name="range" id="myprogressbar" value="0" min="0" max="100">
+        <div class="icons">
+            <!--fontawesome icons-->
+            <i class="fas fa-3x fa-step-backward"></i>
+            <i class="far fa-3x fa-circle-play" id="masterplay"></i>
+            <i class="fas fa-3x fa-step-forward"></i>
+        </div>
+
+        <div class="songinfo">
+            <img src="playing.gif" width="42px" id="gif"> We can't be friends - Ariana Grande
+        </div>
+    </div>
+
+    <script src="https://kit.fontawesome.com/aaf8618bd1.js" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+    
+</body>
+</html>
